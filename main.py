@@ -88,13 +88,13 @@ def agregar_cliente():
     agregar_cliente = tk.Frame(contenedor_principal)
     agregar_cliente.pack(**padding_frame)
 
-    campos = {
-        "Nombre": {"tipo": "entry"},
-        "RUC/DNI": {"tipo": "entry"},
-        "Teléfono": {"tipo": "entry"},
-        "Correo": {"tipo": "entry"},
-        "Dirección": {"tipo": "entry"},
-    }
+    campos = [
+        {"nombre_campo": "Nombre", "tipo": "entry"},
+        {"nombre_campo": "RUC/DNI", "tipo": "entry"},
+        {"nombre_campo": "Teléfono", "tipo": "entry"},
+        {"nombre_campo": "Correo", "tipo": "entry"},
+        {"nombre_campo": "Dirección", "tipo": "entry"},
+    ]
 
     datos = {}  # diccionario para almacenar los datos ingresados por el usuario
 
@@ -108,18 +108,18 @@ def agregar_servidor_venta():
     agregar_servidor_venta = tk.Frame(contenedor_principal)
     agregar_servidor_venta.pack(**padding_frame)
 
-    campos = {
-        "Nombre": {"tipo": "entry"},
-        "Formato": {"tipo": "entry"},
-        "Procesador": {"tipo": "entry"},
-        "Memoria": {"tipo": "entry"},
-        "Red": {"tipo": "entry"},
-        "Almacenamiento": {"tipo": "entry"},
-        "Controladora": {"tipo": "entry"},
-        "Fuente de poder": {"tipo": "entry"},
-        "Administración": {"tipo": "entry"},
-        "Garantía": {"tipo": "entry"},
-    }
+    campos = [
+        {"nombre_campo": "Nombre", "tipo": "entry"},
+        {"nombre_campo": "Formato", "tipo": "entry"},
+        {"nombre_campo": "Procesador", "tipo": "entry"},
+        {"nombre_campo": "Memoria", "tipo": "entry"},
+        {"nombre_campo": "Red", "tipo": "entry"},
+        {"nombre_campo": "Almacenamiento", "tipo": "entry"},
+        {"nombre_campo": "Controladora", "tipo": "entry"},
+        {"nombre_campo": "Fuente de poder", "tipo": "entry"},
+        {"nombre_campo": "Administración", "tipo": "entry"},
+        {"nombre_campo": "Garantía", "tipo": "entry"},
+    ]
 
     datos = {}  # diccionario para almacenar los datos ingresados por el usuario
 
